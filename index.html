@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Saimon Mahmud.">
+  <title>Saimon Mahmud | Personal Portfolio</title>
+  <style>
+    :root { --navy:#0b1730; --blue:#183b70; --gold:#d8b56d; --ink:#172033; --muted:#667085; --paper:#f5f7fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter, "Segoe UI", Arial, sans-serif; color:var(--ink); background:var(--paper); }
+    header { background:linear-gradient(135deg,var(--navy),var(--blue)); color:white; padding:22px 7%; }
+    nav { max-width:1100px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:18px; }
+    .brand { font-weight:800; letter-spacing:.5px; }
+    nav a { color:#e8edf7; text-decoration:none; margin-left:20px; font-size:.94rem; }
+    .hero { max-width:1100px; margin:auto; padding:86px 7% 92px; color:white; background:linear-gradient(135deg,var(--navy),#244b82); }
+    .hero-wrap { max-width:1100px; margin:auto; }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:3px; font-size:.78rem; font-weight:700; }
+    h1 { font-size:clamp(2.5rem,7vw,5rem); line-height:1.03; margin:18px 0; }
+    .hero p { color:#d9e2f1; font-size:1.12rem; max-width:620px; line-height:1.7; }
+    .button { display:inline-block; margin-top:20px; background:var(--gold); color:#15213a; padding:13px 22px; border-radius:8px; text-decoration:none; font-weight:700; }
+    main { max-width:1100px; margin:-30px auto 0; padding:0 7% 60px; position:relative; }
+    .panel { background:white; border:1px solid #e7ebf2; border-radius:18px; padding:30px; box-shadow:0 14px 40px rgba(15,31,57,.07); }
+    h2 { margin:0 0 14px; color:var(--navy); font-size:1.65rem; }
+    .about { line-height:1.8; color:#4c5668; margin:0; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:20px; }
+    .item { background:#f7f9fc; border:1px solid #e9edf4; border-radius:12px; padding:18px; }
+    .label { color:var(--muted); font-size:.78rem; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+    .value { margin-top:7px; color:var(--navy); font-weight:700; overflow-wrap:anywhere; }
+    .note { margin-top:18px; color:#667085; font-size:.9rem; line-height:1.6; }
+    footer { text-align:center; padding:26px 7%; color:#667085; font-size:.9rem; }
+    @media(max-width:650px) {
+      nav { align-items:flex-start; flex-direction:column; }
+      nav a { margin:0 16px 0 0; }
+      .hero { padding-top:65px; }
+      .grid { grid-template-columns:1fr; }
+      .panel { padding:23px; }
+      main { padding-left:5%; padding-right:5%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">SAIMON MAHMUD</div>
+      <div><a href="#about">About</a><a href="#profile">Profile</a></div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-wrap">
+      <div class="eyebrow">Personal Portfolio</div>
+      <h1>Hello, I'm<br>Saimon Mahmud.</h1>
+      <p>Welcome to my personal website. I’m a student who enjoys learning, exploring new ideas, and building skills for the future.</p>
+      <a class="button" href="#about">Explore My Profile</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="panel" id="about">
+      <h2>About Me</h2>
+      <p class="about">I am Saimon Mahmud, a student at Gunners Cantonment English School. This website is my personal space to introduce myself and share my learning journey.</p>
+    </section>
+
+    <section class="panel" id="profile" style="margin-top:22px">
+      <h2>My Profile</h2>
+      <div class="grid">
+        <div class="item"><div class="label">Name</div><div class="value">Saimon Mahmud</div></div>
+        <div class="item"><div class="label">School</div><div class="value">Gunners Cantonment English School</div></div>
+        <div class="item"><div class="label">Class</div><div class="value">Eight</div></div>
+        <div class="item"><div class="label">Interests</div><div class="value">Learning · Technology · Creativity</div></div>
+      </div>
+      <p class="note">Privacy note: For your safety, this public-facing version does not display your exact date of birth or personal email address. Avoid publishing those details on an open website.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Saimon Mahmud · Personal Portfolio</footer>
+</body>
+</html>
